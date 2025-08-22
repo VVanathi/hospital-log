@@ -1,0 +1,124 @@
+body{
+background: #F6F7F8 !important;
+font-style: manrope !important;
+}
+.header{
+background: #FFFFFF;
+border-radius: 70px;
+}
+.font-14{
+    color: #072635;
+    font-size: 14px !important;
+}
+.font-14-sub{
+    color: #707070;
+    font-size: 14px !important;
+}
+a{
+    text-decoration: none !important;
+    color: #072635 !important;
+}
+.content{
+    border-radius: 16px !important;
+    background-color: white !important;
+}
+.content-title{
+    color: #072635 !important;
+    font-size: 24px;
+    font-weight: 800 ;
+}
+.cont-hgt{
+height: 85vh !important;
+}
+.mid-content-1{
+    height: 57vh;
+}
+.mid-content-2{
+    height: 26vh;
+    overflow: hidden;
+}
+#bpChart {
+  height: 200px;
+  max-height: 180px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.rose {
+  background-color: #E66FD2;
+}
+.dot-diastole {
+  background-color: #8C6FE6; 
+}
+#max-systolic, #max-diastolic{
+  font-size: 22px;
+
+}
+.bp-background {
+  background: #F4F0FE;
+  border-radius: 12px;
+  padding: 20px;
+  max-height: 250px;
+}
+.bp-background select{
+  background-color: transparent;
+}
+.resp{
+  background: #E0F3FA 0% 0% no-repeat padding-box;
+border-radius: 12px;
+}
+.temp{
+  background: #FFE6E9 0% 0% no-repeat padding-box;
+border-radius: 12px;
+}
+.heart{
+  background: #FFE6F1 0% 0% no-repeat padding-box;
+border-radius: 12px;
+}
+.font-16{
+    font-size: 16px !important;
+    color: #072635 !important;
+}
+.font-value{
+  font-size: 30px;
+}
+.info-font{
+  font-size: 14px !important;
+  color: #072635 !important;
+}
+.head-hgt{
+height: 10vh !important;
+}
+.custom-scroll {
+  max-height: 350px;
+  overflow-y: auto;
+}
+.profile-img{
+  width: 96px;
+  height: 96px;
+}
+.web{
+  height: -webkit-fill-available;
+}
+.img-fluid{
+  height: 75px;
+  width: 75px;
+}
+.thead-info{
+  background: #F6F7F8;
+  border-radius: 24px;
+}
+.info-btn{
+  background: #01F0D0 0% 0% no-repeat padding-box;
+border-radius: 41px;
+padding: 7px 15px;
+border:transparent;
+}
+.hover-me:hover {
+  background-color: #01F0D0;
+  padding: 5px 7px;
+  border-radius: 41px;
+}
